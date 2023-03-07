@@ -1,5 +1,7 @@
 # Customization
 
+**This information is only applicable to the newest version of Wild Tool Access.**
+
 ## Config Options
 The following options can be adjusted in your/minecraft/folder/config/wild_tool_access/wild_tool_access.properties or, with the help of [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu), in game (requires [Cloth Config API](https://www.curseforge.com/minecraft/mc-mods/cloth-config)):
 * leftClickSelect: If set to true and the access bar is open, you can use left click to select the current item.
