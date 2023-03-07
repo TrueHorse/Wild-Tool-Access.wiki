@@ -20,7 +20,7 @@ The following options can be adjusted in your/minecraft/folder/config/wild_tool_
 * putToTheRightIfPossible: If set to true, the item that would be swapped out of your hotbar goes in the slot to the right instead, if that slot is empty.
 * lockSwappingToSlot: If set to a number between 1 and the size of your hotbar (usually 9), the item swapping will be locked to that hotbar slot. Other numbers disable this option.
 * hotbarSlotAfterSwap: If set to a number between 1 and the size of your hotbar (usually 9), after swapping your selected hotbar slot will be that hotbar slot. Other numbers disable this option.
-* typeToAccess1: This determines what items are contained in bar 1. This can be set to tools, swords, ranged weapons, potions, buckets and stuff with stuff being customizable.
+* typeToAccess1: This determines what items are contained in bar 1. This can be set to tools, swords, ranged weapons, potions, buckets and stuff with stuff being [customizable](https://github.com/TrueHorse/Wild-Tool-Access/wiki/Customization#customizing-what-items-are-contained-in-the-bars).
 * typeToAccess2: See typeToAccess1, but for bar 2.
 
 ## Customizing what items are contained in the bars
