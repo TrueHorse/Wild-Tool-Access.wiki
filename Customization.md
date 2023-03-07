@@ -1,6 +1,6 @@
 # Customization
 
-**This information is only applicable to the newest version of Wild Tool Access.**
+**This information not be applicable to older version of Wild Tool Access.**
 
 ## Config Options
 The following options can be adjusted in your/minecraft/folder/config/wild_tool_access/wild_tool_access.properties or, with the help of [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu), in game (requires [Cloth Config API](https://www.curseforge.com/minecraft/mc-mods/cloth-config)):
