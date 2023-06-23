@@ -16,11 +16,11 @@ The following options can be adjusted in your/minecraft/folder/config/wild_tool_
 * spaceBetweenSlots: This determines how much space should be between the respective slots of the bars.
 * leadingEmptySlot: If set to true, the left most slot of every bar will be empty.
 * heldItemSelected: If set to true, when opening a bar your currently held item is selected, if it is contained in the bar.
-* itemInfoShown: This determines what information should be shown about the current item. This can be set to:
-*     non: No Information is shown.
-*     name: The name of the item is shown.
-*     enchantments: The enchantments/potion effects and name of the item are shown.
-*     all: All relevant information about the item should be shown, including for example how much damage it does, if it is a tool.
+* itemInfoShown: This determines what information should be shown about the current item. This can be set to:  
+     non: No Information is shown.  
+     name: The name of the item is shown.  
+     enchantments: The enchantments/potion effects and name of the item are shown.  
+     all: All relevant information about the item should be shown, including for example how much damage it does, if it is a tool.
 * lastSwappedOutFirst: If set to true and you select an item out of an access bar and you have an item in hand that is contained in that access bar, that item will be in the first slot of that access bar the next time you open it.
 * putToTheRightIfPossible: If set to true, the item that would be swapped out of your hotbar goes in the slot to the right instead, if that slot is empty.
 * lockSwappingToSlot: If set to a number between 1 and the size of your hotbar (usually 9), the item swapping will be locked to that hotbar slot. Other numbers disable this option.
