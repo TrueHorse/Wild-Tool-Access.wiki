@@ -30,7 +30,7 @@ The following options can be adjusted in your/minecraft/folder/config/wild_tool_
 
 ## Customizing what items are contained in the bars
 As mentioned above, typeToAccess1 and 2 determine what is contained in your access bars. The types tools, swords, ranged weapons, potions and buckets are more or less hard coded (If an item belongs to them is determined by if that item derives from a certain Minecraft class), while stuff can be freely defined.  
-To do that you can use the build in wta-command to add items to stuff, remove items from stuff and list its current content, or you can edit the stuff.json file manually, which can be found at your/minecraft/folder/config/wild_tool_access/stuff.json.
+To do that you can use the build in [wta-command](https://github.com/TrueHorse/Wild-Tool-Access/wiki/The-wta-command) to add items to stuff, remove items from stuff and list its current content, or you can edit the stuff.json file manually, which can be found at your/minecraft/folder/config/wild_tool_access/stuff.json.
 
 ## Textures and Sounds
 If you want to replace the build-in textures and sounds by using a resource pack you can find the original files [here](https://github.com/TrueHorse/Wild-Tool-Access/tree/master/src/main/resources/assets/wildtoolaccess) for reference.
