@@ -6,6 +6,7 @@
 The following options can be adjusted in your/minecraft/folder/config/wild_tool_access/wild_tool_access.properties or, with the help of [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu), in game (requires [Cloth Config API](https://www.curseforge.com/minecraft/mc-mods/cloth-config)):
 * leftClickSelect: If set to true and the access bar is open, you can use left click to select the current item.
 * escClose: If set to true and the access bar is open, you can press esc to close it without selecting an item.
+* scrollWithNumberKeys: If set to true, you can use the number keys to scroll to items in the access bars like you can in your hotbar
 * selectSound1: This determines the sound that plays, when you select an item in bar 1. This can be set to a value between 0 and 3, with 0 being no sound.
 * selectSound2: See selectSound1, but for bar 2.
 * barTexture1: This determines the texture of bar 1. If you don't use your own textures 0 will be the default texture and 1 the one made by my brother.
@@ -13,6 +14,8 @@ The following options can be adjusted in your/minecraft/folder/config/wild_tool_
 * xOffset: This can be used to offset the bars horizontally from their default position.
 * yOffset: This can be used to offset the bars vertically from their default position.
 * spaceBetweenSlots: This determines how much space should be between the respective slots of the bars.
+* leadingEmptySlot: If set to true, the left most slot of every bar will be empty.
+* heldItemSelected: If set to true, when opening a bar your currently held item is selected, if it is contained in the bar.
 * itemInfoShown: This determines what information should be shown about the current item. This can be set to:
 *     non: No Information is shown.
 *     name: The name of the item is shown.
