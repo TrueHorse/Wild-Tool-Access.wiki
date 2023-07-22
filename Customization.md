@@ -4,6 +4,7 @@
 
 ## Config Options
 The following options can be adjusted in your/minecraft/folder/config/wild_tool_access/wild_tool_access.properties or, with the help of [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu), in game (requires [Cloth Config API](https://www.curseforge.com/minecraft/mc-mods/cloth-config)):
+* **toggleMode**: If enabled, you don't need to hold down the key to keep the access bar open.
 * **leftClickSelect**: If set to true and the access bar is open, you can use left click to select the current item.
 * **escClose**: If set to true and the access bar is open, you can press esc to close it without selecting an item.
 * **scrollWithNumberKeys**: If set to true, you can use the number keys to scroll to items in the access bars like you can in your hotbar
