@@ -26,12 +26,11 @@ The following options can be adjusted in your/minecraft/folder/config/wild_tool_
 * **putToTheRightIfPossible**: If set to true, the item that would be swapped out of your hotbar goes in the slot to the right instead, if that slot is empty.
 * **lockSwappingToSlot**: If set to a number between 1 and the size of your hotbar (usually 9), the item swapping will be locked to that hotbar slot. Other numbers disable this option.
 * **hotbarSlotAfterSwap**: If set to a number between 1 and the size of your hotbar (usually 9), after swapping your selected hotbar slot will be that hotbar slot. Other numbers disable this option.
-* **typeToAccess1**: This determines what items are contained in bar 1. This can be set to tools, swords, ranged weapons, potions, buckets and stuff with stuff being [customizable](https://github.com/TrueHorse/Wild-Tool-Access/wiki/Customization#customizing-what-items-are-contained-in-the-bars).
+* **typeToAccess1**: This determines what items are contained in bar 1. The types can freely be [created/customized](https://github.com/TrueHorse/Wild-Tool-Access/wiki/Customization#customizing-what-items-are-contained-in-the-bars).
 * **typeToAccess2**: See typeToAccess1, but for bar 2.
 
 ## Customizing what items are contained in the bars
-As mentioned above, typeToAccess1 and 2 determine what is contained in your access bars. The types tools, swords, ranged weapons, potions and buckets are more or less hard coded (If an item belongs to them is determined by if that item derives from a certain Minecraft class), while stuff can be freely defined.  
-To do that you can use the build in [wta-command](https://github.com/TrueHorse/Wild-Tool-Access/wiki/The-wta-command) to add items to stuff, remove items from stuff and list its current content, or you can edit the stuff.json file manually, which can be found at your/minecraft/folder/config/wild_tool_access/stuff.json.
+As mentioned above, typeToAccess1 and 2 determine what is contained in your access bars. The types are defined by .json files at your/minecraft/folder/config/wild_tool_access/stuff.json and can be created/edited manually or by using the build in [wta-command](https://github.com/TrueHorse/Wild-Tool-Access/wiki/The-wta-command).
 
 ## Textures and Sounds
 If you want to replace the build-in textures and sounds by using a resource pack you can find the original files [here](https://github.com/TrueHorse/Wild-Tool-Access/tree/master/src/main/resources/assets/wildtoolaccess) for reference.
